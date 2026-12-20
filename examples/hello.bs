@@ -1,0 +1,7 @@
+name = "World"
+
+func greet(who)
+  say "Hello, {who}"
+
+if name isnt ""
+  greet name

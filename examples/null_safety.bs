@@ -1,0 +1,14 @@
+# Null safety by default with !. opt-out
+
+user = { profile: { name: "Ada" } }
+guest = null
+
+say user.profile.name
+say guest.profile.name
+
+# Explicit non-null assertion (normal dot access)
+say user!.profile!.name
+
+# Assignment targets stay normal JS
+user.profile.name = "Grace"
+say user.profile.name

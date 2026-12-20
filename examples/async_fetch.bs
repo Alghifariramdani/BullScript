@@ -1,0 +1,9 @@
+# Cleaner async: auto-async functions, fetch with fallback, and fetch all
+
+func loadUser(url)
+  data = fetch url or { ok: false, name: "Guest" }
+  return data
+
+func loadMany(a, b)
+  results = fetch all [a, b] or []
+  return results

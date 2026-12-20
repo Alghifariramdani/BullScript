@@ -1,0 +1,20 @@
+{
+  "name": "bullscript",
+  "version": "0.1.0",
+  "description": "BullScript (BS) — a simpler, human-readable language that compiles to JavaScript.",
+  "type": "module",
+  "bin": {
+    "bs": "./src/cli.js"
+  },
+  "main": "./src/compiler.js",
+  "exports": {
+    ".": "./src/compiler.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
